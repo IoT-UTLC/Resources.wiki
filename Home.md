@@ -1,6 +1,6 @@
 # Urban Traffic-light Control in IoT (IoT-UTLC) Project
 
-![Maquette](http://zupimages.net/viewer.php?id=18/35/np9t.jpg)
+![Maquette](https://zupimages.net/up/18/35/np9t.jpg)
 
 ## Introduction
 In this wiki page, we will explain how we implemented our project. We propose a concept of a Traffic-light control through the Internet of Things (IoT). We have prototyped a proof of concept using a number of technological solutions such as 6LowPAN, MQTT protocol, IEEE 802.15.4, Contiki Os, Re-motes, .etc. You would be able throughout the Wiki steps to rebuild our project and to reuse our source codes to prototype new IoT solutions.  
@@ -54,7 +54,7 @@ The traffic lights have three states (or colors) corresponding to values:
 Ici pour un effort de présentation, un feu à base de leds ont été fabriqués afin d'obtenir un meilleur affichage et compréhension pour ce projet.
 Pour la mise en place de cette solution, 3 leds (rouge, jaune, vert) ont été disposés et branchés sur les pins RGB du Re-mote et la masse a été placée sur une des GRD (ground) présente. Ainsi pour les brancher correctement il faut brancher dans l'ordre sur la LED1 le rouge, la LED2, le vert et enfin sur la LED3 l’orange.
 [Image ci-dessous]. Le Re-mote fourni assez d'énergie directement via ses pins pour allumer les différentes leds.
-![PinDisposition](http://zupimages.net/viewer.php?id=18/35/lxxd.png)
+![PinDisposition](https://zupimages.net/up/18/35/lxxd.png)
 
 
 ## Road's sensors (touch sensor)
@@ -69,7 +69,7 @@ The obtained values of the touch sensor are around 32 000 (for example, 32 764).
 
 If you obtain values around 2268 or so, check again if you have connected the touch sensor to the right ADC port. Indeed, such values suggest a bad connection or bad understanding of the value sent to the Re-mote.
 
-![TouchSensor](http://zupimages.net/viewer.php?id=18/35/c28v.jpg)
+![TouchSensor](https://zupimages.net/up/18/35/c28v.jpg
 
 [FR]
 Similairement à ce que l'on a effectué précédemment, une fois cette condition respectée, le Re-mote va lancer la fonction `send_packet_event()`que l'on a vu précédemment. C'est dans celle-ci que l'on interviendra pour définir l'ID du feu et donc de la rue qui sera prioritaire.
@@ -115,7 +115,7 @@ The Border Router has a webserver, accessing via our navigator Firefox by instal
 You can see in the web page the list of neighbors that the Border Router is capable to reach and its routing table.
 You should have an empty list but it will be useful to confirm if all our Re-motes are well connected to our 6LoWPAN network.
 
-![BorderRouterWebServer](http://zupimages.net/viewer.php?id=18/35/z0qz.png)
+![BorderRouterWebServer](https://zupimages.net/up/18/35/z0qz.png)
 
 
 ### Step 2 : Setup of Traffic lights 
@@ -124,7 +124,7 @@ The goal is to obtain a behavior close to what we can find in a crossroad. Our m
 
 For synchronization, we defined master and slave traffic lights. Only masters send periodically packets to notify a will to change their states. To have a good working cycle of a change every 30 seconds, Re-motes have to be started at the same time using the RESET button (right button of the Re-mote). In addition, we specified two roads A and B and for each one we have one master traffic light. The master of the road A got a lead of 30 seconds compared to the master of the road B. Coupling this specification with a transmission rate of 1 packet every minutes, you obtain this timeline:
 
-![Timeline Traffic lights](http://zupimages.net/viewer.php?id=18/35/yf0k.png)
+![Timeline Traffic lights](https://zupimages.net/up/18/35/yf0k.png)
 
 
 Slave traffic lights will obey changing their states after receiving the master’s packets. 
@@ -270,7 +270,7 @@ With these information, we have everything we need to know. Ethernet Router is w
 Depending on how your connection to Internet is, this IP address can vary and so, it could be useful to check if it has not change sometimes.
 This IPv4 address is accessible everywhere from the internet and it is the gateway of our 6LoWPAN network.
 
-![EthernetRouterWebServer](http://zupimages.net/viewer.php?id=18/35/kx88.png)
+![EthernetRouterWebServer](https://zupimages.net/up/18/35/kx88.png)
 
 ### Step 2 : Set up traffic lights
 Now, flash your 4 Re-motes for traffic lights.

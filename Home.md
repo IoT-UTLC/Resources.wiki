@@ -1,4 +1,8 @@
-# Urban Traffic-light Control in IoT (IoT-UTLC) Project
+# Urban Traffic-light Control in IoT (IoT-UTLC) Testbed
+## Conference papers 
+Zitouni, R., Petit, J., Djoudi, A., & George, L. (2019). Iot-based urban traffic-light control: Modelling, prototyping and evaluation of mqtt protocol. In Proceedings - 2019 IEEE International Congress on Cybermatics: 12th IEEE International Conference on Internet of Things, 15th IEEE International Conference on Green Computing and Communications, 12th IEEE International Conference on Cyber, Physical and So. https://doi.org/10.1109/iThings/GreenCom/CPSCom/SmartData.2019.00051
+
+Petit, J., Zitouni, R., & George, L. (2018). Prototyping of Urban Traffic-Light Control in IoT. In 2018 IEEE International Smart Cities Conference (ISC2) (pp. 1–2). IEEE. https://doi.org/10.1109/ISC2.2018.8656717
 
 ![Maquette](https://zupimages.net/up/18/35/np9t.jpg)
 
